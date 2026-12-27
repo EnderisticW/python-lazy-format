@@ -1,0 +1,73 @@
+{
+  "name": "python-lazy-format",
+  "displayName": "%name%",
+  "description": "%description%",
+  "version": "1.0.0",
+  "publisher": "lazy-python",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Formatters"
+  ],
+  "keywords": [
+    "python",
+    "format",
+    "enter",
+    "pep8",
+    "空格"
+  ],
+  "activationEvents": [
+    "onLanguage:python"
+  ],
+  "main": "./dist/extension.js",
+  "browser": "./dist/extension.js",
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": {
+      "supported": true
+    }
+  },
+  "contributes": {
+    "configuration": {
+      "title": "%name%",
+      "properties": {
+        "pythonLazyFormat.enabled": {
+          "type": "boolean",
+          "default": true,
+          "scope": "resource",
+          "description": "%enabled%"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "esbuild src/extension.js --bundle --platform=browser --format=cjs --external:vscode --target=es2020 --outfile=dist/extension.js",
+    "test": "node --test test/*.test.js",
+    "vscode:prepublish": "npm run build -- --minify",
+    "package": "vsce package --no-dependencies --allow-missing-repository"
+  },
+  "dependencies": {
+    "@lezer/common": "1.5.7",
+    "@lezer/python": "1.1.22"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "3.9.2",
+    "esbuild": "0.28.2"
+  },
+  "icon": "media/icon.png",
+  "files": [
+    "dist/extension.js",
+    "media/icon.png",
+    "THIRD_PARTY_NOTICES.txt",
+    "LICENSE",
+    "package.nls*.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/EnderisticW/python-lazy-format.git"
+  }
+}

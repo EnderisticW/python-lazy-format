@@ -1,0 +1,5 @@
+{
+  "name": "Lazy Python Formatter",
+  "description": "Press Enter in VS Code to tidy up spacing on the Python line you just finished.",
+  "enabled": "Adjust spacing on the previous Python line when you press Enter at the end of a line."
+}

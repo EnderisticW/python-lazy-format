@@ -1,0 +1,5 @@
+{
+  "name": "めんどくさがりのための Python 整形ツール",
+  "description": "Python の行末で Enter を押すと、今書いた行のスペースが整います。",
+  "enabled": "Python の行末で Enter を押したときに、直前の行のスペースを整えます。"
+}
