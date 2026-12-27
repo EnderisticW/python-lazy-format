@@ -24,7 +24,7 @@ a = [1 + 2, 3, 4, 5]
 
 送给和我一样的懒人强迫症朋友们 o(￣ヘ￣o＃)
 
-**[下载安装包 · v1.0.0 (.vsix)](https://github.com/EnderisticW/python-lazy-format/raw/main/downloads/python-lazy-format-1.0.0.vsix)**
+**[下载安装包 · v1.0.0 (.vsix)](https://raw.githubusercontent.com/EnderisticW/python-lazy-format/v1.0.0/downloads/python-lazy-format-1.0.0.vsix)**
 
 ### 安装与使用
 
@@ -94,7 +94,7 @@ Ahh. Much better. Where was I?
 
 For everyone else who’s picky about spaces and too lazy to type them. o(￣ヘ￣o＃)
 
-**[Download · v1.0.0 (.vsix)](https://github.com/EnderisticW/python-lazy-format/raw/main/downloads/python-lazy-format-1.0.0.vsix)**
+**[Download · v1.0.0 (.vsix)](https://raw.githubusercontent.com/EnderisticW/python-lazy-format/v1.0.0/downloads/python-lazy-format-1.0.0.vsix)**
 
 ### Give it a try
 
@@ -128,7 +128,7 @@ a = [1 + 2, 3, 4, 5]
 
 スペースを打つのは面倒。でも、ないと気になる。そんな仲間に捧げます (っ˘ω˘ς )
 
-**[ダウンロード · v1.0.0 (.vsix)](https://github.com/EnderisticW/python-lazy-format/raw/main/downloads/python-lazy-format-1.0.0.vsix)**
+**[ダウンロード · v1.0.0 (.vsix)](https://raw.githubusercontent.com/EnderisticW/python-lazy-format/v1.0.0/downloads/python-lazy-format-1.0.0.vsix)**
 
 ### 使い方
 
@@ -164,7 +164,7 @@ a = [1 + 2, 3, 4, 5]
 
 ฝากไว้ให้เพื่อน ๆ ที่ขี้เกียจเคาะเว้นวรรค แต่ก็ทนเห็นโค้ดติดกันไม่ได้เหมือนกันนะ 🫶
 
-**[ดาวน์โหลด · v1.0.0 (.vsix)](https://github.com/EnderisticW/python-lazy-format/raw/main/downloads/python-lazy-format-1.0.0.vsix)**
+**[ดาวน์โหลด · v1.0.0 (.vsix)](https://raw.githubusercontent.com/EnderisticW/python-lazy-format/v1.0.0/downloads/python-lazy-format-1.0.0.vsix)**
 
 ### วิธีใช้
 
